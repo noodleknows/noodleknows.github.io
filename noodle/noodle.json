@@ -1,0 +1,19 @@
+{
+  "image": "noodle.webp",
+  "size": [1218, 1336],
+  "background": "transparent",
+  "fit": 0.95,
+  "body": { "center": [610, 740], "radius": [500, 620], "depth": 400 },
+  "mounds": [
+    { "center": [614, 182], "radius": [205, 215], "depth": 60, "base": 110 },
+    { "center": [1130, 640], "radius": [150, 190], "depth": 60 },
+    { "center": [120, 830], "radius": [150, 180], "depth": 60 }
+  ],
+  "turn": { "yaw": 21, "pitch": 14, "roll": 4, "pivot": [610, 1120], "fullAbove": 760, "noneBelow": 1330, "feet": 0.12 },
+  "glasses": { "center": [617, 563], "radius": [345, 175], "lift": 64 },
+  "lenses": [ { "center": [449, 563.5], "radius": 119 }, { "center": [785, 563.5], "radius": 119 } ],
+  "pupil": { "radius": 66, "travel": 47, "rest": [12, 2], "iris": "#6b3a17", "ring": "#b8712f" },
+  "lid": { "sample": [0, 400] },
+  "feet": [ [470, 1300, 120], [745, 1300, 120] ],
+  "light": { "relight": 0.5, "shimmer": 0.5, "rim": 0.5 }
+}
