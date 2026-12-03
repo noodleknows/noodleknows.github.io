@@ -1,19 +1,19 @@
 {
   "image": "noodle.webp",
-  "size": [1218, 1336],
+  "size": [1032, 1128],
   "background": "transparent",
   "fit": 0.95,
-  "body": { "center": [610, 740], "radius": [500, 620], "depth": 400 },
+  "body": { "center": [527, 652], "radius": [420, 525], "depth": 335 },
   "mounds": [
-    { "center": [614, 182], "radius": [205, 215], "depth": 60, "base": 110 },
-    { "center": [1130, 640], "radius": [150, 190], "depth": 60 },
-    { "center": [120, 830], "radius": [150, 180], "depth": 60 }
+    { "center": [534, 160], "radius": [174, 182], "depth": 52, "base": 94 },
+    { "center": [947, 562], "radius": [130, 165], "depth": 50 },
+    { "center": [125, 800], "radius": [180, 720], "depth": 72 }
   ],
-  "turn": { "yaw": 21, "pitch": 14, "roll": 4, "pivot": [610, 1120], "fullAbove": 760, "noneBelow": 1330, "feet": 0.12 },
-  "glasses": { "center": [617, 563], "radius": [345, 175], "lift": 64 },
-  "lenses": [ { "center": [449, 563.5], "radius": 119 }, { "center": [785, 563.5], "radius": 119 } ],
-  "pupil": { "radius": 66, "travel": 47, "rest": [12, 2], "iris": "#6b3a17", "ring": "#b8712f" },
-  "lid": { "sample": [0, 400] },
-  "feet": [ [470, 1300, 120], [745, 1300, 120] ],
-  "light": { "relight": 0.5, "shimmer": 0.5, "rim": 0.5 }
+  "turn": { "yaw": 21, "pitch": 14, "roll": 4, "pivot": [527, 946], "fullAbove": 660, "noneBelow": 1122, "feet": 0.12 },
+  "glasses": { "center": [529, 479], "radius": [290, 152], "lift": 54 },
+  "lenses": [ { "center": [390, 478.8], "radius": 93 }, { "center": [669.3, 479.5], "radius": 93 } ],
+  "pupil": { "radius": 50, "travel": 36, "rest": [9, 2], "iris": "#6b3a17", "ring": "#b8712f" },
+  "lid": { "sample": [0, 370] },
+  "feet": [ [387, 1100, 100], [637, 1100, 100] ],
+  "light": { "relight": 0.28, "shimmer": 0.35, "rim": 0.15 }
 }
