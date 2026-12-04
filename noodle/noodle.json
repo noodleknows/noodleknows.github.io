@@ -1,19 +1,139 @@
 {
-  "image": "noodle.webp",
-  "size": [1032, 1128],
-  "background": "transparent",
-  "fit": 0.95,
-  "body": { "center": [527, 652], "radius": [420, 525], "depth": 335 },
-  "mounds": [
-    { "center": [534, 160], "radius": [174, 182], "depth": 52, "base": 94 },
-    { "center": [947, 562], "radius": [130, 165], "depth": 50 },
-    { "center": [125, 800], "radius": [180, 720], "depth": 72 }
+ "image": "noodle.webp",
+ "size": [
+  1032,
+  1096
+ ],
+ "background": "transparent",
+ "fit": 0.95,
+ "body": {
+  "center": [
+   508.8,
+   593.6
   ],
-  "turn": { "yaw": 21, "pitch": 14, "roll": 4, "pivot": [527, 946], "fullAbove": 660, "noneBelow": 1122, "feet": 0.12 },
-  "glasses": { "center": [529, 479], "radius": [290, 152], "lift": 54 },
-  "lenses": [ { "center": [390, 478.8], "radius": 93 }, { "center": [669.3, 479.5], "radius": 93 } ],
-  "pupil": { "radius": 50, "travel": 36, "rest": [9, 2], "iris": "#6b3a17", "ring": "#b8712f" },
-  "lid": { "sample": [0, 370] },
-  "feet": [ [387, 1100, 100], [637, 1100, 100] ],
-  "light": { "relight": 0.28, "shimmer": 0.35, "rim": 0.15 }
+  "radius": [
+   364.6,
+   457.9
+  ],
+  "depth": 335
+ },
+ "mounds": [
+  {
+   "center": [
+    504.6,
+    398.6
+   ],
+   "radius": [
+    288.3,
+    212.0
+   ],
+   "depth": 60,
+   "base": 80
+  },
+  {
+   "center": [
+    500.3,
+    93.3
+   ],
+   "radius": [
+    76.3,
+    93.3
+   ],
+   "depth": 40
+  },
+  {
+   "center": [
+    907.3,
+    585.1
+   ],
+   "radius": [
+    118.7,
+    161.1
+   ],
+   "depth": 50
+  },
+  {
+   "center": [
+    144.2,
+    695.3
+   ],
+   "radius": [
+    127.2,
+    220.5
+   ],
+   "depth": 64
+  }
+ ],
+ "turn": {
+  "yaw": 21,
+  "pitch": 14,
+  "roll": 4,
+  "pivot": [
+   479.1,
+   898.9
+  ],
+  "fullAbove": 610.6,
+  "noneBelow": 1092,
+  "feet": 0.12
+ },
+ "glasses": {
+  "center": [
+   502.0,
+   438.4
+  ],
+  "radius": [
+   254.4,
+   114.5
+  ],
+  "lift": 54
+ },
+ "lenses": [
+  {
+   "center": [
+    359.0,
+    444.0
+   ],
+   "radius": 93.3
+  },
+  {
+   "center": [
+    645.7,
+    432.3
+   ],
+   "radius": 91.6
+  }
+ ],
+ "pupil": {
+  "radius": 59.4,
+  "travel": 25.4,
+  "rest": [
+   8,
+   2
+  ],
+  "iris": "#22120a",
+  "ring": "#4a2a12"
+ },
+ "lid": {
+  "sample": [
+   5,
+   310
+  ]
+ },
+ "feet": [
+  [
+   351.1,
+   1038.8,
+   84.8
+  ],
+  [
+   605.5,
+   1038.8,
+   84.8
+  ]
+ ],
+ "light": {
+  "relight": 0.28,
+  "shimmer": 0.2,
+  "rim": 0.15
+ }
 }
